@@ -1,0 +1,70 @@
+    .tittle{ 
+         background-color: #19477b;
+         color:white ;
+         text-align: center;}
+
+   .git{
+         background-color: #19477b;
+         border-radius: 20px;
+         width: 100px;}
+          
+   .section1,.section2,.section3{
+         background-color: #ffffff;
+         border-radius: 20px;
+         border-style:solid;
+         padding-bottom: 10px;}
+   
+    .sections{
+         color: rgba(16, 16, 186, 0.828);}
+
+    .my-photo,.intro{
+         display: inline-block;}
+
+    .my-photo{
+         border-radius: 600px;}
+   
+    .intro{
+         width: 400px;
+         height: 150px;}
+
+    .text-blue{
+         color: blue;}
+
+    .card-html ,.card-css ,.card-js ,.card-react{       
+         width: 200px;
+         height: 100px;
+         display: inline-block;
+         border-radius: 20px;
+         border-style: solid;}
+
+    .icons{
+         height: 100px;;
+         width: 100px;     
+         border-width: 10px;}
+
+    .companies{
+         color:blue;}
+
+    .connection{
+         background-color:#19477b;
+         color: white;}
+
+    .middle{
+         margin-top: 20px;
+         margin-bottom: 20px;
+         margin-left: 50px;
+         margin-right: 50px;
+         background-color: #f5f6fa;}
+
+    .contactways{
+         color:  #fff;
+         padding: 20px;}
+    
+    .footer{
+         text-align: center;
+         background-color: #0f1b3d;
+         color: #fff;
+         padding: 20px;
+         border-radius: 10px;}
+
+   
