@@ -1,0 +1,715 @@
+
+/************************************************ start general css  ***********************************************/
+html{
+    scroll-behavior: smooth;
+}
+.float-right{
+    float: right;
+}
+.float-left{
+    float: left;
+}
+.clear{
+    clear: both;
+}
+
+/************************************************ end general css  ***********************************************/
+
+/********************************************* start of special css  *********************************************/
+
+
+/********************************************* start nav bar  *********************************************/
+
+.navbar{
+    background-color: #f5f3fd;
+    border-bottom: 1px solid ;
+    border-color: #ddd6fe;
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    padding:0 20px;
+   
+}
+
+.logo a ,.links a {
+    color: #333333;
+    text-decoration: none;
+}
+.logo a{
+    display: block;
+    margin: 15px ;
+    font-size: 20px;
+    font-weight: bold;
+}
+ .logo img{
+    width: 25px;
+    vertical-align: middle;
+    background-color: #8654ff;
+    border-radius: 8px;
+
+    
+}
+.links{
+    
+    float: left;
+    margin : 20px; 
+    font-size: 15px;
+}
+.links a[href="#home"]{
+    color: #7c3aed;
+    border-bottom: 2px solid ;
+    border-color: #7c3aed;
+    padding-bottom: 5px;
+}
+/********************************************* end nav bar  *********************************************/
+
+
+
+
+/********************************************* start of hero section  *********************************************/
+
+
+
+
+.hero-section{
+    padding: 100px;
+    
+}
+
+.drone-image{
+  width: 50%;
+  position: relative;
+  border: 2px solid ;
+  border-color: #e5e5ea;
+  border-radius: 20px;
+  padding: 10px;
+
+}
+.drone-image img{
+    width: 100%;
+    height: auto;
+    border-radius: 20px;
+}
+
+.badge{
+    background-color: #8654ff;
+    position: absolute;  
+    border-radius: 20px; 
+    top: 20px;
+    color: white;
+    padding:  10px;
+    font-size: 10px;
+    left: 15%;
+    font-weight: bolder;
+}
+
+
+
+.drone-information{
+    width: 45%;
+    color: #333333;
+   
+    
+}
+.tags span{
+    background-color: #a285ff;
+    color: white;
+    padding: 10px;
+    margin: 10px;
+    border-radius: 20px;
+    font-size: 15px;
+    font-weight: bolder;
+    display: inline-block;
+
+    
+}
+.drone-information h1{
+    font-size: 50px;
+    margin: 15px;
+}
+
+.drone-information h1 span{
+    color: #8654ff;
+     
+    
+}
+
+
+
+
+.drone-information p {
+    line-height: 2;
+}
+.price{
+     font-size: 25px; 
+     font-weight: bold; 
+     margin: 10px;
+     }
+
+.deleted{ 
+    font-size: 15px; 
+    margin: 10px;
+ }
+
+.save{
+    background-color: #fde2e2;
+    color: #d62828;
+    padding:  10px;
+    border-radius: 20px;
+    font-size: 10px;
+    font-weight: bold;
+}
+
+
+
+.buttons a {
+    display: block;
+    text-align: center;
+    padding: 20px;
+    margin-bottom: 10px;
+    border-radius: 70px;
+    font-weight: bolder;
+    text-decoration: none;
+}
+.buttons a:first-child {
+    background-color:#8654ff ;
+    color: white;
+    border: 1px solid ;
+    
+}
+.buttons a:last-child {
+    
+    color:#333333;
+    border:  solid #d5d5dc;
+    border: 1px solid ;
+}
+.buttons img{
+    width: 20px;
+    vertical-align: middle;
+    margin: 5px;
+}
+
+
+body{
+    font-family: "Exo", sans-serif;
+}
+
+
+/********************************************* end of hero section  *********************************************/
+
+
+
+/********************************************* start of key feautures section  *********************************************/
+
+
+
+.Key-Features{
+    
+     padding: 80px 190px;
+   
+     background-color: #faf8ff;
+   
+}
+.box{
+    padding-block: 20px;
+    width: 30%;
+    border: 2px solid ;
+    border-color: grey;
+    border-radius: 30px;
+    box-sizing: border-box;
+    background-color: white;
+    padding: 50px;
+    
+}
+
+.box > p:first-of-type{
+    font-size: 30px;
+    font-weight: bold;
+    letter-spacing: 1px;
+   
+}
+.box h3{
+     font-size: 30px; 
+     margin: 10px 0 20px; 
+     color: #333; 
+    }
+
+.box > p:nth-of-type(2){
+     font-size: 20px; 
+     line-height: 1; 
+    }
+
+
+
+
+.Key-Features-head{
+    
+    
+    background-color: transparent;
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.Key-Features-head span{ 
+    color: #7c3aed;
+ }
+.Key-Features-head h2{ 
+    font-size: 52px;
+     color: #333;
+ }
+.Key-Features-head p{
+     font-size: 20px; 
+    }
+.drone-features{
+   
+    display: flex;
+    flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+    gap: 30px;
+   
+}
+
+.camera-features{
+   background-color: #ede9fe; 
+}
+
+.camera-features > p:first-of-type{
+     color: #7c3aed; 
+    }
+
+.PHOTOGRAPHY-features{
+    background-color: #cffafe; 
+}
+.PHOTOGRAPHY-features > p:first-of-type{ 
+    color: #2b8fb3;
+
+}
+
+.ENDURANCE-features{
+    background-color: #d1fae5; 
+    color: #ddd6fe;
+}
+
+.ENDURANCE-features > p:first-of-type{ 
+    color: #2f9e6b; 
+}
+
+
+.CONNECTIVITY-features{
+   background-color:#ffedd5;
+}
+
+.CONNECTIVITY-features > p:first-of-type{ 
+    color: #c2570c;
+ }
+
+
+
+.SAFETY-features{
+    background-color: #dbeafe;;
+}
+ .SAFETY-features > p:first-of-type{ 
+    color: #1d6fa5;
+ }
+
+
+
+.PERFORMANCE-features{
+    background-color:  #fee2e2; 
+}
+.PERFORMANCE-features > p:first-of-type{  
+    color: #c81e3a; 
+}
+
+
+.info-summary{
+    
+     background-color: transparent;
+    border-top: 1px solid ;
+    border-color: #e5e7eb;
+    margin-top: 30px;
+    padding-top: 30px;
+}
+.info-summary p:first-child{
+     font-size: 40px; 
+     font-weight: bold; 
+     color: #6d3fb5; 
+     margin: 0;
+     }
+.info-summary p:last-child{
+     font-size: 22px; 
+     color: #6b7280; 
+     margin: 5px 0 0; 
+    }
+
+
+
+    .explore{
+    background-color: #7529f5;
+    color: white;
+    margin-top: 50px;
+    padding: 50px ;
+    border-radius:50px;
+    display: grid;
+    align-items: center;
+}
+
+.explore p:first-child{
+    font-size: 20px;
+    font-weight: bold;
+    color: #ddd6fe;
+    margin: 0;
+}
+.explore h3{
+    font-size: 30px;
+    margin: 5px ;
+}
+.explore p:nth-of-type(2){
+    font-size: 15px;
+    margin: 0;
+}
+
+.explore a{
+    grid-column: 2;
+    grid-row: 1 / span 3;
+    background-color: white;
+    color: #6d1fe0;
+    font-weight: bold;
+    font-size: 30px;
+    text-decoration: none;
+    padding: 30px ;
+    border-radius: 50px;
+}
+
+
+.box{
+    transition: transform 2s ;
+}
+.box:hover{
+    transform: translateY(-20px);
+   ;
+}
+    
+    
+    
+/********************************************* end of key features section  *********************************************/
+
+
+/********************************************* start of  customers section  *********************************************/
+
+
+
+
+.customer-section{ 
+    padding: 60px 100px; 
+}
+.customer-head, .final-rate, .recomendation, .more{
+     text-align: center; 
+    }
+.customer-head span{ 
+    color: #7c2cf5; 
+}
+
+
+.rating-card, .customer-review{ 
+    border: 2px solid; 
+    border-radius: 30px;
+    border-color: #e5e5ea;
+ }
+
+.rating-card{ 
+    width: 20%; 
+    padding: 5%; 
+    position: sticky;
+    top: 50px;
+    
+}
+
+.random-reviewers{ 
+    width: 60%; 
+}
+.final-rate p:first-child{ 
+    font-size: 50px; 
+    font-weight: bold; 
+    margin: 0; 
+}
+
+.stars{ 
+    color: #f5c50f;
+ }
+
+
+
+.customer-review{ 
+    padding: 20px;
+     margin-bottom: 10px;
+     }
+
+.customer-review  p{ 
+    clear: both; 
+    }   
+.review img{ 
+    width: 50px; 
+    height: 50px; 
+    border-radius: 50%;
+    border: 2px solid ;
+    border-color: #a285ff;
+    margin-right: 15px; 
+    }
+.reviewer-name h4, .reviewer-name p{ 
+    margin: 0 5px; 
+}
+.more a{ 
+    display: inline-block; 
+    background-color: #8654ff;
+    color: white;
+    padding: 20px 20px; 
+    border-radius: 50px;
+    text-decoration: none; 
+    font-weight: bold; 
+    }
+
+/********************************************* end of customers  section  *********************************************/
+
+/********************************************* start of another products  section  *********************************************/
+
+.another-products{
+    background-color: #f7f5ff;
+    padding :80px 190px;
+
+}
+
+.products-header{
+
+    text-align: center;
+    margin-bottom: 50px;
+}
+.products-header span{
+    color: #7c3aed;
+}
+
+.products-header h2 {
+    font-size: 40px;
+    
+}
+
+.products-header p{
+    font-size: 20px;
+}
+
+
+.accessories{
+    display: flex;
+    gap:50px;
+    
+}
+
+.product-card{
+    width: 25%;
+    box-sizing: border-box;
+    background-color: white;
+    padding: 30px;
+    border-radius: 40px;
+    border: 2px solid ;
+    border-color: #ede9fe;
+    
+}
+
+.img-wrap{
+    position: relative;
+}
+
+.img-wrap img{
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 20px;
+}
+.accessory-badge ,.essential-badge ,.power-badge,.safety-badge{
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    color: white;
+    padding: 8px 20px;
+    border-radius: 30px;
+    font-size: 15px;
+}
+.accessory-badge{ 
+    background-color: #34b89a;
+ }
+ .essential-badge{ 
+    background-color: #3ec46d;
+ }
+ .power-badge{ 
+    background-color: #2bb3d6;
+ }
+.safety-badge{ 
+    background-color: #f97316;
+ }
+
+
+
+
+
+
+.product-card h3{ 
+    font-size: 30px; 
+     color: #333;
+ }
+.product-card p{
+     font-size: 20px; 
+     }
+
+.price-row{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 20px;
+}
+.price-row strong{ 
+    font-size: 40px; 
+    color: #333;
+ }
+.price-row a{
+    background-color: #8b3cf7;
+    color: white;
+    text-decoration: none;
+    padding: 20px;
+    border-radius: 30px;
+    font-size: 15px;
+}
+    .view-all-accessories{
+    text-align: center;
+    margin: 150px;
+}
+.view-all-accessories a{
+    display: inline-block;
+    padding: 30px;
+    border: 2px solid #7c3aed;
+    border-radius: 50px;
+    color: #6d1fe0;
+    font-size: 30px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+    
+    
+    
+
+
+/********************************************* end of another products  section  *********************************************/
+
+
+
+
+
+/********************************************* start of footer  section  *********************************************/
+.footer{
+    background-color: #131a2b;
+    color: white;
+    padding: 90px 190px 60px;
+    
+    
+}
+.upper-footer{
+    display: flex;
+    gap: 50px;
+}
+
+
+.footer-logo{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+.footer-logo img{ 
+    width: 60px; 
+    height: 60px; 
+    border-radius: 20px; 
+}
+.footer-logo h3{ 
+    font-size: 40px;
+    
+}
+.first-section p{
+    font-size: 20px;
+    margin: 20px ;
+    max-width: 300px;
+}
+
+.social-media{
+     display: flex; 
+     gap: 20px; 
+    }
+.social-media a{
+    width: 50px;
+    height: 50px;
+    background-color: #1f2639;
+    border-radius: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-size: 20px;
+    text-decoration: none;
+}
+.social-media img{
+    width: 20px;
+    height: 20px;
+    
+}
+
+
+.footer-links{
+    display: flex;
+    flex-direction: column;
+}
+.footer-links h4{ 
+    font-size: 30px; 
+     
+}
+.footer-links a{
+    color: #9ca3af;
+    text-decoration: none;
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+.down-footer{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 2px solid #252d42;
+    margin-top: 60px;
+    padding-top: 50px;
+}
+.down-footer p{ 
+    font-size: 20px; 
+   }
+
+
+   .payment-ways{
+     display: flex;
+      gap: 40px;
+      
+     }
+.payment-ways img{
+    height: 60px;
+    background-color: white;
+    padding: 8px ;
+    border-radius: 20px;
+    box-sizing: border-box;
+}
+
+
+
+
+
+/********************************************* end of footer  section  *********************************************/
+
+
+
+
+
+/********************************************* end of special css  *********************************************/
